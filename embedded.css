@@ -1,0 +1,134 @@
+/* =========================
+   EMBEDDED PAGE LAYOUT
+========================= */
+
+.topics-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.topics-container h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   GRID (MATCH FIGMA)
+========================= */
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* =========================
+   TOPIC CARD
+========================= */
+
+.topic-card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  text-align: left;
+  position: relative;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Title */
+.topic-card h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.topic-card button {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.6);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.topic-card button:hover {
+  background: white;
+  color: black;
+}
+
+/* Hover Effect */
+.topic-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   FIGMA COLORS
+========================= */
+
+.c-programming {
+  background: linear-gradient(135deg, #6c63ff, #5a54e0);
+}
+
+.cpp-programming {
+  background: linear-gradient(135deg, #00c853, #00a844);
+}
+
+.embedded-c {
+  background: linear-gradient(135deg, #ff6d00, #e65100);
+}
+
+.communication {
+  background: linear-gradient(135deg, #ffb300, #ff8f00);
+}
+
+.rtos {
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+}
+
+.arm {
+  background: linear-gradient(135deg, #ef5350, #c62828);
+}
+
+.embedded-linux {
+  background: linear-gradient(135deg, #ec407a, #ad1457);
+}
+
+/* =========================
+   BADGE (TOP LABEL)
+========================= */
+
+.page-badge {
+  display: inline-block;
+  background: #e3f2fd;
+  color: #1e88e5;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .topics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .topics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topic-card {
+    text-align: center;
+  }
+}
